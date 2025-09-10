@@ -1,6 +1,6 @@
 [project]
 name = "hdit"
-version = "0.0.1-beta.5"
+version = "0.0.1-beta.6"
 authors = [
   { name = "Caewinix", email = "Caewinix@yeah.net" },
 ]
@@ -14,8 +14,7 @@ dependencies = [
     "tqdm",
     "pillow",
     "safetensors",
-    "torchvision",
-    "natten"
+    "torchvision"
 ]
 description = "The Hourglass Diffusion Transformer (HDiT) is an image generative model that exhibits linear scaling with pixel count, supporting training at high-resolution directly in pixel-space."
 readme = "README.md"
@@ -31,5 +30,5 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project.urls]
-"Homepage" = "https://github.com/Caewinix/Hourglass-Diffusion-Transformer"
-"Bug Tracker" = "https://github.com/Caewinix/Hourglass-Diffusion-Transformer/issues"
+"Homepage" = "https://github.com/Caewinix/hdit"
+"Bug Tracker" = "https://github.com/Caewinix/hdit/issues"
